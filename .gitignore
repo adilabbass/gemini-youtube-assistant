@@ -6,7 +6,7 @@ __pycache__/
 # Virtual environment
 venv/
 env/
-.env
+youtube_assistant_env/
 
 # Streamlit
 .streamlit/
@@ -20,8 +20,9 @@ temp_media.mp4
 temp_audio.mp3
 
 # IDE specific files
-.vscode/
 .idea/
 
 # Logs
 *.log
+config.bat
+node_modules

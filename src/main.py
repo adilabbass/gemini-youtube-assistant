@@ -6,6 +6,8 @@ from gemini_client import configure_genai, process_media
 from analyzer import get_timestamps, get_seo_info, get_social_media_post
 import constants
 
+import utils.transport
+import utils.session
 st.set_page_config(
     page_title="Video/Audio Analysis with Google AI",
     layout=constants.PAGE_LAYOUT,
